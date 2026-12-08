@@ -1,0 +1,53 @@
+{
+  "format_version": 2,
+  "items": {
+    "minecraft:golden_hoe": [
+      {
+        "bedrock_identifier": "geyser_mc:item/portal_gun_potatos",
+        "bedrock_options": {
+          "icons": {
+            "default": "geyser_mc.item_portal_gun_potatos_icon"
+          }
+        },
+        "custom_model_data": 1,
+        "type": "legacy"
+      }
+    ],
+    "minecraft:stone_hoe": [
+      {
+        "bedrock_identifier": "geyser_mc:item/portal_gun_p-boddy",
+        "bedrock_options": {
+          "icons": {
+            "default": "geyser_mc.item_portal_gun_p-boddy_icon"
+          }
+        },
+        "custom_model_data": 1,
+        "type": "legacy"
+      }
+    ],
+    "minecraft:iron_hoe": [
+      {
+        "bedrock_identifier": "geyser_mc:item/portal_gun_atlas",
+        "bedrock_options": {
+          "icons": {
+            "default": "geyser_mc.item_portal_gun_atlas_icon"
+          }
+        },
+        "custom_model_data": 1,
+        "type": "legacy"
+      }
+    ],
+    "minecraft:wooden_hoe": [
+      {
+        "bedrock_identifier": "geyser_mc:item/portal_gun_chell",
+        "bedrock_options": {
+          "icons": {
+            "default": "geyser_mc.item_portal_gun_chell_icon"
+          }
+        },
+        "custom_model_data": 1,
+        "type": "legacy"
+      }
+    ]
+  }
+}

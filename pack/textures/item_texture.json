@@ -1,0 +1,18 @@
+{
+  "resource_pack_name": "portalgun",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "geyser_mc.item_portal_gun_atlas_icon": {
+      "textures": "textures/item/portal_gun_atlas_icon"
+    },
+    "geyser_mc.item_portal_gun_chell_icon": {
+      "textures": "textures/item/portal_gun_chell_icon"
+    },
+    "geyser_mc.item_portal_gun_p-boddy_icon": {
+      "textures": "textures/item/portal_gun_p-boddy_icon"
+    },
+    "geyser_mc.item_portal_gun_potatos_icon": {
+      "textures": "textures/item/portal_gun_potatos_icon"
+    }
+  }
+}

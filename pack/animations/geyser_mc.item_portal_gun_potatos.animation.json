@@ -1,0 +1,71 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.geyser_mc.item_portal_gun_potatos.hold_third_person": {
+      "loop": true,
+      "bones": {
+        "bone": {
+          "position": [
+            -0.0,
+            12.5,
+            1.5
+          ],
+          "rotation": [
+            90.0,
+            -91.0,
+            -90.0
+          ],
+          "scale": [
+            0.81,
+            0.81,
+            0.81
+          ]
+        }
+      }
+    },
+    "animation.geyser_mc.item_portal_gun_potatos.hold_first_person": {
+      "loop": true,
+      "bones": {
+        "bone": {
+          "position": [
+            -0.0,
+            12.5,
+            0.0
+          ],
+          "rotation": [
+            10.0,
+            -0.0,
+            0.0
+          ],
+          "scale": [
+            0.81,
+            0.81,
+            0.81
+          ]
+        }
+      }
+    },
+    "animation.geyser_mc.item_portal_gun_potatos.head": {
+      "loop": true,
+      "bones": {
+        "bone": {
+          "position": [
+            0.0,
+            25.40375,
+            0.0
+          ],
+          "rotation": [
+            -0.0,
+            -90.0,
+            0.0
+          ],
+          "scale": [
+            0.53055,
+            0.53055,
+            0.53055
+          ]
+        }
+      }
+    }
+  }
+}

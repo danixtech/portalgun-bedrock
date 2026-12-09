@@ -12,7 +12,9 @@ Run from the repository root with Python 3.
 python3 scripts/build.py
 ```
 
-The build checks JSON and pack references and writes `dist/portalgun.zip` with `manifest.json` at the ZIP root. It also copies the fixed mapping to `dist/geyser_item_mappings.json`. Git ignores `dist/`. The GitLab build job runs the same command and publishes both files as artifacts.
+The build checks JSON and pack references and writes `dist/portalgun.zip` with `manifest.json` at the ZIP root. It also copies the fixed mapping to `dist/geyser_item_mappings.json`. Git ignores `dist/`. The GitHub Actions Build workflow runs the same command and uploads both files as the `portalgun-bedrock` artifact.
+
+In the repository's **Actions** tab, open a successful **Build** run and download **portalgun-bedrock** from **Artifacts** on the run summary. Extract the downloaded artifact, then install `portalgun.zip` and `geyser_item_mappings.json` in the separate Geyser directories below. Keep `portalgun.zip` intact.
 
 ## Install on Paper with Geyser-Spigot
 
@@ -32,6 +34,6 @@ Use the data directory created by your Geyser installation. Confirm `enable-cust
 
 ## Cosmic Code Flow
 
-This checkout uses the adjacent Star Bazaar Cosmic Code Flow lifecycle as its reference. Intake and discovery establish the work scope and source revision. Stabilization uses the local build and GitLab artifacts. Review uses the build results and, for pose changes, the commit/version screenshot record. Release is a manual installation of a selected artifact pair. Record continuity in the ignored local handoff.
+This checkout uses the adjacent Star Bazaar Cosmic Code Flow lifecycle as its reference. Intake and discovery establish the work scope and source revision. Stabilization uses the local build and GitHub Actions artifacts. Review uses the build results and, for pose changes, the commit/version screenshot record. Release is a manual installation of a selected artifact pair. Record continuity in the ignored local handoff.
 
-GitLab issue, milestone and merge request tracking can be wired up once the repository has a GitLab project and remote.
+Use GitHub issues for work items, milestones for release groupings, and pull requests for review.
